@@ -1,0 +1,16 @@
+{
+  "name": "gearcheck-live",
+  "version": "1.0.0",
+  "description": "Spur-gear pair checker with independent verification in a Luxor Agent Cloud sandbox",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@luxorai/sandbox": "^1.4.2"
+  },
+  "license": "MIT"
+}
