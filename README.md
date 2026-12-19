@@ -36,3 +36,7 @@ LUXOR_API_KEY=your_key_here npm start
 - `GET /health` — `{ ok, app, luxorConfigured }`
 - `POST /api/check` — gear calculation JSON
 - `POST /api/luxor-verify` — calculation plus Luxor sandbox verification result
+
+## Live demo
+
+**https://gearcheck-live.onrender.com/** — open in a new tab (Render free tier may take ~30s to wake), run Check, then Verify in Luxor Sandbox.
